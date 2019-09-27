@@ -1,5 +1,4 @@
-웹프레임워크2 homework1 입니다.
-
+etore 쇼핑몰입니다.
 상품목록
 ![image](https://user-images.githubusercontent.com/43156636/55463464-19a45900-5634-11e9-8959-73a332280184.png)
 
